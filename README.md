@@ -1,4 +1,4 @@
-# DOPA-project: processed peptide–silica data
+# DOPA processed data
 
 Processed structural and interaction-energy data for molecular dynamics simulations of five peptide sequences at hydroxylated and non-hydroxylated silica interfaces.
 
@@ -6,7 +6,7 @@ Authors: JinXuan Qi and Suwei Liu.
 
 ## Download and verification
 
-Download [Allan_Processed_Data_20261028.zip](https://github.com/slm156/DOPA-project/releases/download/v1.0.0/Allan_Processed_Data_20261028.zip) from the [v1.0.0 release](https://github.com/slm156/DOPA-project/releases/tag/v1.0.0). The dataset was packaged on 28 October 2026. The ZIP is a release attachment because its size exceeds GitHub’s ordinary Git file limit.
+Download [DOPA_Processed_Data.zip](https://github.com/slm156/DOPA-project/releases/download/v1.0.0/DOPA_Processed_Data.zip) from the [v1.0.0 release](https://github.com/slm156/DOPA-project/releases/tag/v1.0.0). The dataset was packaged on 28 October 2026. The ZIP is a release attachment because its size exceeds GitHub’s ordinary Git file limit.
 
 Archive size: 517,907,000 bytes.
 
@@ -16,7 +16,7 @@ SHA-256:
 c9081541c5ee4bcd5cb2fd25a41a10f65f98e1525421270330db375b67153604
 ```
 
-After extraction, enter `Allan_Processed_Data_20261028` and run:
+After extraction, enter the dataset folder and run:
 
 ```sh
 python3 code/verify_package.py
